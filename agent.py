@@ -291,6 +291,8 @@ from livekit.plugins.turn_detector.multilingual import MultilingualModel
 from config import Settings
 from faq_store import store as faq_store, load_all as load_all_faqs
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("va-almosafer")
 
 settings = Settings.load()

@@ -4,4 +4,5 @@ __pycache__/
 *.py[cod]
 
 # VS Code
-.vscode/
+config.bat
+node_modules
